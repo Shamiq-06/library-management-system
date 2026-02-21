@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 
 import java.io.*;
 import java.nio.file.Files;
-import java.nio.file.Paths;
+import java.nio.file.Path;
 import java.nio.file.StandardOpenOption;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
@@ -83,10 +83,10 @@ public class FileStorageService {
             }
 
             String timestamp = LocalDateTime.now().format(formatter);
-            String logEntry = String.format("[%s] %s - Book ID: %s, Title: '%s', Author: '%s'%n",
+            String logEntry = "[%s] %s - Book ID: %s, Title: '%s', Author: '%s'%n".formatted(
                     timestamp, action, book.getId(), book.getTitle(), book.getAuthor());
 
-            Files.write(Paths.get(historyFilePath), logEntry.getBytes(),
+            Files.write(Path.of(historyFilePath), logEntry.getBytes(),
                     StandardOpenOption.APPEND);
         } catch (IOException e) {
             System.err.println("Error logging action: " + e.getMessage());
