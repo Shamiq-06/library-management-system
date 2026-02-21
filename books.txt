@@ -1,0 +1,3 @@
+# Library Management System - Sample Books Data
+# Format: ID|Title|Author|Available
+# This file is auto-generated on first run if it doesn't exist

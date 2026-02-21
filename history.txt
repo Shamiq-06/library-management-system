@@ -1,0 +1,3 @@
+# Library Management System - Transaction History
+# Format: [timestamp] ACTION - Book ID: xxx, Title: 'xxx', Author: 'xxx'
+# This file logs all book operations (ADD, UPDATE, DELETE, BORROW, RETURN)
