@@ -44,7 +44,8 @@ public class FileStorageService {
         try (BufferedReader reader = new BufferedReader(new FileReader(file))) {
             String line;
             while ((line = reader.readLine()) != null) {
-                if (!line.trim().isEmpty()) {
+                // Skip empty lines and comment lines starting with #
+                if (!line.trim().isEmpty() && !line.trim().startsWith("#")) {
                     Book book = Book.fromFileFormat(line);
                     if (book != null) {
                         books.add(book);
@@ -63,6 +64,14 @@ public class FileStorageService {
      */
     public void saveBooks(List<Book> books) {
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(booksFilePath))) {
+            // Write header
+            writer.write("# Library Management System - Books Database");
+            writer.newLine();
+            writer.write("# Format: ID|Title|Author|Available(true/false)");
+            writer.newLine();
+            writer.write("# Example: B001|The Great Gatsby|F. Scott Fitzgerald|true");
+            writer.newLine();
+            // Write books
             for (Book book : books) {
                 writer.write(book.toFileFormat());
                 writer.newLine();

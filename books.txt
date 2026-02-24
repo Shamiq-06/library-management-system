@@ -1,3 +1,54 @@
-# Library Management System - Sample Books Data
-# Format: ID|Title|Author|Available
-# This file is auto-generated on first run if it doesn't exist
+# Library Management System - Books Database
+# Format: ID|Title|Author|Available(true/false)
+# Example: B001|The Great Gatsby|F. Scott Fitzgerald|true
+
+B001|The Great Gatsby|F. Scott Fitzgerald|true
+B002|To Kill a Mockingbird|Harper Lee|true
+B003|1984|George Orwell|true
+B004|Pride and Prejudice|Jane Austen|true
+B005|The Catcher in the Rye|J.D. Salinger|true
+B006|Animal Farm|George Orwell|true
+B007|The Hobbit|J.R.R. Tolkien|true
+B008|Brave New World|Aldous Huxley|true
+B009|The Lord of the Rings|J.R.R. Tolkien|true
+B010|Harry Potter and the Philosopher's Stone|J.K. Rowling|true
+B011|The Chronicles of Narnia|C.S. Lewis|true
+B012|Jane Eyre|Charlotte Bronte|true
+B013|Wuthering Heights|Emily Bronte|true
+B014|Moby Dick|Herman Melville|true
+B015|The Odyssey|Homer|true
+B016|The Iliad|Homer|true
+B017|War and Peace|Leo Tolstoy|true
+B018|Crime and Punishment|Fyodor Dostoevsky|true
+B019|The Brothers Karamazov|Fyodor Dostoevsky|true
+B020|Anna Karenina|Leo Tolstoy|true
+B021|The Divine Comedy|Dante Alighieri|true
+B022|Don Quixote|Miguel de Cervantes|true
+B023|Great Expectations|Charles Dickens|true
+B024|A Tale of Two Cities|Charles Dickens|true
+B025|Oliver Twist|Charles Dickens|true
+B026|The Picture of Dorian Gray|Oscar Wilde|true
+B027|Frankenstein|Mary Shelley|true
+B028|Dracula|Bram Stoker|true
+B029|The Adventures of Sherlock Holmes|Arthur Conan Doyle|true
+B030|The Count of Monte Cristo|Alexandre Dumas|true
+B031|Les Miserables|Victor Hugo|true
+B032|The Three Musketeers|Alexandre Dumas|true
+B033|Alice's Adventures in Wonderland|Lewis Carroll|true
+B034|The Little Prince|Antoine de Saint-Exupery|true
+B035|Fahrenheit 451|Ray Bradbury|true
+B036|The Grapes of Wrath|John Steinbeck|true
+B037|Of Mice and Men|John Steinbeck|true
+B038|Lord of the Flies|William Golding|true
+B039|The Scarlet Letter|Nathaniel Hawthorne|true
+B040|Heart of Darkness|Joseph Conrad|true
+B041|The Metamorphosis|Franz Kafka|true
+B042|One Hundred Years of Solitude|Gabriel Garcia Marquez|true
+B043|Slaughterhouse-Five|Kurt Vonnegut|true
+B044|Catch-22|Joseph Heller|true
+B045|The Handmaid's Tale|Margaret Atwood|true
+B046|The Road|Cormac McCarthy|true
+B047|Life of Pi|Yann Martel|true
+B048|The Kite Runner|Khaled Hosseini|true
+B049|The Book Thief|Markus Zusak|true
+B050|The Alchemist|Paulo Coelho|true

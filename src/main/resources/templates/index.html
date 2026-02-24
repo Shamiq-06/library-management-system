@@ -219,7 +219,10 @@
                                 <!-- Borrow/Return Button -->
                                 <button class="btn btn-sm action-btn"
                                         th:classappend="${book.available ? 'btn-warning' : 'btn-info'}"
-                                        th:onclick="'confirmToggle(\'' + ${book.id} + '\', \'' + ${book.title} + '\', ' + ${book.available} + ')'"
+                                        th:data-book-id="${book.id}"
+                                        th:data-book-title="${book.title}"
+                                        th:data-book-available="${book.available}"
+                                        onclick="confirmToggle(this.dataset.bookId, this.dataset.bookTitle, this.dataset.bookAvailable === 'true')"
                                         th:title="${book.available ? 'Borrow' : 'Return'}">
                                     <i class="bi" th:classappend="${book.available ? 'bi-cart-plus' : 'bi-arrow-return-left'}"></i>
                                     <span th:text="${book.available ? 'Borrow' : 'Return'}"></span>
@@ -227,14 +230,17 @@
                                 
                                 <!-- Edit Button -->
                                 <button class="btn btn-primary btn-sm action-btn" 
-                                        th:onclick="'editBook(\'' + ${book.id} + '\')'"
+                                        th:data-book-id="${book.id}"
+                                        onclick="editBook(this.dataset.bookId)"
                                         title="Edit">
                                     <i class="bi bi-pencil-square"></i> Edit
                                 </button>
                                 
                                 <!-- Delete Button -->
                                 <button class="btn btn-danger btn-sm action-btn" 
-                                        th:onclick="'confirmDelete(\'' + ${book.id} + '\', \'' + ${book.title} + '\')'"
+                                        th:data-book-id="${book.id}"
+                                        th:data-book-title="${book.title}"
+                                        onclick="confirmDelete(this.dataset.bookId, this.dataset.bookTitle)"
                                         title="Delete">
                                     <i class="bi bi-trash"></i> Delete
                                 </button>
